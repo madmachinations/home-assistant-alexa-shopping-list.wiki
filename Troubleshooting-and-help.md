@@ -24,7 +24,7 @@ If you're still stuck, or you don't understand an instruction, make a post on th
 
 https://github.com/madmachinations/home-assistant-alexa-shopping-list/discussions/categories/community-support
 
-## Step 3 - Open an issue if something is clearly broken
+## Step 3 - If something is clearly broken or the other steps haven't worked
 
 If you've read all the documentation and been through the setup steps twice, and you're getting an weird error or strange behaviour - then you can go further.
 
