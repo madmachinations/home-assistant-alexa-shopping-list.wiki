@@ -2,7 +2,7 @@ So it's all gone wrong huh?
 
 Please read the following sections for how best to proceed:
 
-## Step 1 - Burn it down to the gwound
+## Step 1 - Burn it down
 
 Purge everything.
 
