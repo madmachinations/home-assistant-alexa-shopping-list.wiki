@@ -4,7 +4,7 @@ There are several steps to get this installed and working.
 
 Before you begin, you should be sure you can meet these requirements:
 
-### Hardware
+**Hardware**
 
 You need a computer on your network capable of running the server application 24/7. This computer must have either an x86_64 OR an Arm64 CPU. For most this will be the system where you are running Home Assistant currently.
 
@@ -12,13 +12,13 @@ The server application itself is very light weight, however, during a sync proce
 
 **Raspberry Pis will likely struggle, but would probably work on a pi4 or 5. Though this is untested**
 
-### Amazon account
+**Amazon account**
 
 You need the login details for the Amazon account where your Alexa device is going to add things to the shopping list.
 
 Currently, if your amazon account has a passkey associated with it - this can cause problems during the authentication process.
 
-### Eyes
+**Eyes**
 
 Please read through these steps carefully and with some patience.
 
