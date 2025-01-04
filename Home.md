@@ -6,10 +6,10 @@ This is a custom component for Home Assistant, which allows you to synchronise y
 
 It is made of two main parts:
 
-### The Server
+**The Server**
 
 This is a small Selenium based application, which accesses your shopping list on the Amazon Website.
 
-### The Component
+**The Component**
 
 This is the part you add to your Home Assistant installation. It connects to the server to periodically sync the shopping lists in both places
