@@ -6,6 +6,7 @@ A development environment is needed for two things:
 ## Requirements
 
 - You must have Python 3 installed on your system.
+- You must have either Chrome or Chromium browser installed.
 
 ## Step 1 - Clone the repo
 
@@ -34,4 +35,20 @@ It should say the server was started, and the process will run in that terminal 
 You can run the client with `python client.py`
 
 When you run the client it will be like any other installation. It will attempt to connect to the server and take you through the configuration process.
+
+## Visual Debugging
+
+If you are having a problem where you cannot get an installation to work, or have some other issue, you can disable headless mode and see what is happening when the server is using the amazon site.
+
+This assumes you have setup the local server development environment as described in Step 2.
+
+If the local server is currently running, kill that process with CTRL + C or whatever.
+
+Next, set this environment variable like so:
+
+`export ALEXA_SHOPPING_LIST_DEBUG=1`
+
+Now, start up your local server again with `python server.py`.
+
+You can now run the client and talk to the server as normal. But all functionality which involves talking to the amazon website will open a chrome/chromium window and you can see what is happening at the point where what you are investigating goes wrong.
 
