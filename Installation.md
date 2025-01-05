@@ -4,6 +4,8 @@ There are a few steps involved to getting it all set up and installed, and half 
 
 Everyone makes mistakes and that's fine, but I am one person and it's extremely time consuming to walk people individually through these steps.
 
+**Use the menu in the side bar on the right to navigate this guide a bit easier.**
+
 ## Requirements
 
 Before you begin, you should be sure you can meet these requirements:
