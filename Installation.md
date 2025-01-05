@@ -1,30 +1,28 @@
-There are several steps to get this installed and working.
-
-## Requirements
-
-Before you begin, you should be sure you can meet these requirements:
-
-**Hardware**
-
-You need a computer on your network capable of running the server application 24/7. This computer must have either an x86_64 OR an Arm64 CPU. For most this will be the system where you are running Home Assistant currently.
-
-The server application itself is very light weight, however, during a sync process it will start up a web browser to access the Amazon website. As such, the computer running this needs to be powerful enough to handle this process while running Home Assistant.
-
-**Raspberry Pis will likely struggle, but would probably work on a pi4 or 5. Though this is untested**
-
-**Amazon account**
-
-You need the login details for the Amazon account where your Alexa device is going to add things to the shopping list.
-
-Currently, if your amazon account has a passkey associated with it - this can cause problems during the authentication process.
-
-**Eyes**
-
 Please read through these steps carefully and with some patience.
 
 There are a few steps involved to getting it all set up and installed, and half of the issues which get opened are simply due to people skipping steps or not reading instructions.
 
 Everyone makes mistakes and that's fine, but I am one person and it's extremely time consuming to walk people individually through these steps.
+
+## Requirements
+
+Before you begin, you should be sure you can meet these requirements:
+
+### Hardware
+
+You need a computer on your network capable of running the server application 24/7. This computer must have either an x86_64 OR an Arm64 CPU. For most this will be the system where you are running Home Assistant currently.
+
+The server application itself is very light weight, however, during a sync process it will start up a web browser to access the Amazon website. As such, the computer running this needs to be powerful enough to handle this process while running Home Assistant.
+
+Raspberry Pis will likely struggle, but would probably work on a pi4 or 5. Though this is entirely a guess and is untested.
+
+### Amazon account
+
+You need the login details for the Amazon account where your Alexa device is going to add things to the shopping list.
+
+Currently, if your amazon account has a passkey associated with it - this can cause problems during the authentication process.
+
+I have no proof of this, yet, but I suspect you MUST have MFA setup on your Amazon account. And that you must ONLY have 1 form of MFA set up on your account, preferably the one where it texts you. I suspect some people have had issues because the MFA form changes during the login process when you have none or several forms of MFA set up on your account.
 
 
 ## Step 1 -  Installing the server
