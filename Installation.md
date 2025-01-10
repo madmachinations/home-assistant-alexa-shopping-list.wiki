@@ -10,6 +10,10 @@ Everyone makes mistakes and that's fine, but I am one person and it's extremely 
 
 Before you begin, you should be sure you can meet these requirements:
 
+### Software
+
+Within your Home Assistant installation, you need to have the shopping list integration installed and enabled first.
+
 ### Hardware
 
 You need a computer on your network capable of running the server application 24/7. This computer must have either an x86_64 OR an Arm64 CPU. For most this will be the system where you are running Home Assistant currently.
