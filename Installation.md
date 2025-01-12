@@ -14,6 +14,10 @@ Before you begin, you should be sure you can meet these requirements:
 
 Within your Home Assistant installation, you need to have the shopping list integration installed and enabled first.
 
+You also need on your laptop/PC which you are using now, to ensure you have python installed and ready.
+
+You need the login details for the Amazon account where your Alexa device is going to add things to the shopping list.
+
 ### Hardware
 
 You need a computer on your network capable of running the server application 24/7. This computer must have either an x86_64 OR an Arm64 CPU. For most this will be the system where you are running Home Assistant currently.
@@ -21,14 +25,6 @@ You need a computer on your network capable of running the server application 24
 The server application itself is very light weight, however, during a sync process it will start up a web browser to access the Amazon website. As such, the computer running this needs to be powerful enough to handle this process while running Home Assistant.
 
 Raspberry Pis will likely struggle, but would probably work on a pi4 or 5. Though this is entirely a guess and is untested.
-
-### Amazon account
-
-You need the login details for the Amazon account where your Alexa device is going to add things to the shopping list.
-
-Currently, if your amazon account has a passkey associated with it - this can cause problems during the authentication process.
-
-I have no proof of this, yet, but I suspect you MUST have MFA setup on your Amazon account. And that you must ONLY have 1 form of MFA set up on your account, preferably the one where it texts you. I suspect some people have had issues because the MFA form changes during the login process when you have none or several forms of MFA set up on your account.
 
 
 ## Step 1 -  Installing the server
@@ -159,10 +155,12 @@ When the client starts it immediately tries to connect to the server. If it can 
 If the server is _not_ yet configured, the configuration process will start:
 
 1) The first thing it will ask, is what domain name do you access the amazon website through. The default value is `amazon.co.uk`, because I'm British, so... it is what it is. This has only been tested on amazon.co.uk so far.
-2) Next it will check if the server is logged into your account on the amazon website, which it won't be. So it will immediately ask you to enter the email address and password you login to Amazon with.
-3) If your account has MFA enabled, after a few moments it should ask you to enter your MFA code.
-4) Assuming all of this went to plan, the server should now be authenticated with your account on the Amazon website.
-5) You will now find yourself on the client command line, you can just type `quit` and press enter to close it, or press `ctrl + c`. If you have things on your alexa shopping list already, you can check if you can see them by typing `list` and pressing enter. After 5-10 seconds you should see your shopping list in the terminal.
+2) Next it will check if the server is logged into your account on the amazon website, which it won't be. So it will begin the authentication process.
+3) It will ask you if you want to download chromium browser, type `Y` and press enter to continue. After a few moments it should have downloaded and extracted the files it needs.
+4) It will tell you that next a browser window will open on the amazon website, that you must login, and KEEP THE BROWSER WINDOW OPEN. Then return to the terminal window when you have logged into your amazon account successfully. Type `Y` and press enter to acknowledge the instructions and open the browser.
+5) The browser should open onto the amazon website. Login into your account. After you have logged in KEEP THE BROWSER OPEN and go back to the terminal window. It will be asking if you are logged in. Type `Y` and press enter to confirm you are. The browser will close itself.
+6) Assuming all of this went to plan, the server should now be authenticated with your account on the Amazon website.
+7) You will now find yourself on the client command line, you can just type `quit` and press enter to close it, or press `ctrl + c`. If you have things on your alexa shopping list already, you can check if you can see them by typing `list` and pressing enter. After 5-10 seconds you should see your shopping list in the terminal.
 
 As far as Amazon is concerned, this is like you opening the website in chromium and using your account to use the shopping list.
 
@@ -170,7 +168,7 @@ Your actual login credentials, your email and password, are NOT stored anywhere.
 
 Instead, all the cookies and values in the web browser session once logged in are saved by the server, and reloaded each time it has to do something.
 
-If it is synchronising regularly, this session should just stay alive. But it possible your session will expire or become invalidated after a long while. In which case you will have to open the client again at some point and perform the login steps again.
+If it is synchronising regularly, this session should just stay alive. But it's possible your session will expire or become invalidated after a long while. In which case you will have to open the client again at some point and perform the login steps again.
 
 
 ## Step 3 - Install the custom component to Home Assistant
