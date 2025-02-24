@@ -45,7 +45,3 @@ I would appreciate any help from anyone for testing and further development on v
 It was a fight to get the damn thing to work, and I don't doubt it will require maintenance.
 
 I have limited time but I will always try to help and accomodate as much as I can.
-
-If you like this thing and it works for you, and you have the means, then please consider buying me a coffee. Which if I'm honest I will definitely spend on beer and pizza. But sure let's call that "coffee".
-
-<a href="https://buymeacoffee.com/madmachinations" target="_blank"><img src="https://cdn.buymeacoffee.com/buttons/default-orange.png" alt="Buy Me A Coffee" height="41" width="174"></a>
