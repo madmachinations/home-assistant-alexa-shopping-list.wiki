@@ -41,9 +41,32 @@ You can find pre-built containers on docker hub here:
 
 https://hub.docker.com/r/madmachinations/ha-alexa-shopping-list-sync
 
+These have been built for x86_64 and arm64 environments.
+
 **When you run the container, make sure you mount a local directory into the container's `/config` path. This is where configuration and session data will be persisted.**
 
-These have been built for x86_64 and arm64 environments.
+You can run the server directly in docker with a command like this:
+
+```
+docker run -d --restart unless-stopped -v /path/on/host:/config madmachinations/ha-alexa-shopping-list-sync:latest
+```
+
+Making sure to replace `/path/on/host` with a valid path where the server can persist some files.
+
+If you're using docker compose you can create a docker-compose.yaml file like so:
+
+```
+version: '3.8'
+
+services:
+  ha_alexa_shopping_list:
+    image: madmachinations/ha-alexa-shopping-list-sync:latest
+    restart: unless-stopped
+    volumes:
+      - /path/on/host:/config
+```
+
+Again, making sure to replace `/path/on/host` with a valid path where the server can persist some files. And then run `docker-compose up -d`.
 
 ### Via the HASS Add-on
 
